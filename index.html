@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <title>Crumb & Crust Bakery | Fresh Artisan Breads, Cakes & Pastries</title>
+    <link rel="shortcut icon" href="logo.jpeg" type="image/x-icon">
+    <meta name="description" content="Crumb & Crust Bakery offers freshly baked artisan breads, custom celebration cakes, flaky croissants, and organic pastries made daily.">
+    <meta name="keywords" content="Bakery Shop, Fresh Bread, Custom Cakes, Pastries, Artisan Bakery, Croissants, Dessert Shop">
+    <meta name="author" content="Crumb & Crust Bakery">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.crumbandcrustbakery.com/index.html">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:title" content="Crumb & Crust Bakery - Freshly Baked Happiness">
+    <meta property="og:description" content="Discover handcrafted breads, decadent cakes, and morning pastries baked fresh every dawn.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Schema.org Structured Data for Local Bakery SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Crumb & Crust Bakery",
+      "description": "Artisan bakery specializing in sourdough breads, custom cakes, and French pastries.",
+      "servesCuisine": "Bakery & Pastries",
+      "priceRange": "$$"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class="fas fa-bread-slice"></i> Crumb<span>&Crust</span>
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Bakery Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 4-SLIDE CAROUSEL -->
+    <section class="hero-carousel" aria-label="Featured Bakery Highlights">
+        <!-- Slide 1: Home Info -->
+        <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Welcome to Crumb & Crust</span>
+                <h1>Baked Fresh Every Dawn With Pure Love</h1>
+                <p>Hamari bakery mein rozana subah taza organic ingredients se artisan breads, crispy croissants aur soft cakes tayyar kiye jate hain.</p>
+                <a href="#featured-section" class="btn btn-primary">Explore Home Specials</a>
+            </div>
+        </div>
+
+        <!-- Slide 2: About Info -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Our Heritage & Craft</span>
+                <h1>15+ Years of Artisan Baking Tradition</h1>
+                <p>Janiye hamari kahani, hamare master bakers ki mehnat aur hamari secret sourdough recipes ke baare mein.</p>
+                <a href="about.html" class="btn btn-primary">Go to About Page</a>
+            </div>
+        </div>
+
+        <!-- Slide 3: Menu Info -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Delicious Bakery Menu</span>
+                <h1>Decadent Cakes, Pastries & Sourdough</h1>
+                <p>Chocolate truffle cakes se lekar butter croissants aur cupcakes tak—hamara mukammal bakery menu dekhein.</p>
+                <a href="menu.html" class="btn btn-primary">View Bakery Menu</a>
+            </div>
+        </div>
+
+        <!-- Slide 4: Contact Info -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Custom Orders & Visits</span>
+                <h1>Order Custom Cakes or Visit Our Cafe</h1>
+                <p>Shadi, birthday ya kisi bhi khushi ke moqay ke liye custom cake order karein ya hamari branch visit karein.</p>
+                <a href="contact.html" class="btn btn-primary">Go to Contact Page</a>
+            </div>
+        </div>
+
+        <button class="carousel-btn prev-btn" id="prevSlide" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn" id="nextSlide" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT STARTS BELOW CAROUSEL -->
+    <main id="featured-section">
+        <!-- Why Choose Us -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Promise</span>
+                    <h2 class="section-title">Why Customers Love Our Bakery</h2>
+                    <p>Hum har bite mein behtareen zaika aur freshness ki guarantee dete hain.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="fas fa-wheat-awn fa-2x" style="color: var(--primary); margin-bottom: 15px;"></i>
+                            <h3 class="card-title">100% Organic Flour</h3>
+                            <p>Hum baghair kisi chemical ya preservative ke khalis chakki aur imported organic flour istemal karte hain.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="fas fa-fire-burner fa-2x" style="color: var(--primary); margin-bottom: 15px;"></i>
+                            <h3 class="card-title">Freshly Baked Hourly</h3>
+                            <p>Hamare ovens subah 5 baje se raat tak chalte hain taake aap ko hamesha garam aur taza bakery items milein.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="fas fa-cake-candles fa-2x" style="color: var(--primary); margin-bottom: 15px;"></i>
+                            <h3 class="card-title">Custom Theme Cakes</h3>
+                            <p>Aapke khawabon ke mutabiq designer wedding aur birthday cakes jo dikhne aur khane dono mein lajawab hain.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Bestsellers -->
+        <section class="section-padding bg-cream">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Customer Favorites</span>
+                    <h2 class="section-title">Signature Bakery Bestsellers</h2>
+                    <p>Hamare sab se zyada pasand kiye jane wale freshly baked items.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="French Butter Croissant" class="card-img">
+                        <div class="card-body">
+                            <span class="card-tag">Pastries</span>
+                            <h3 class="card-title">French Butter Croissant</h3>
+                            <p>27 crispy layers jo khalis French butter se tayyar ki gayi hain.</p>
+                            <div class="card-price">
+                                <span>Rs. 350</span>
+                                <a href="menu.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">View Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Belgian Chocolate Truffle Cake" class="card-img">
+                        <div class="card-body">
+                            <span class="card-tag">Cakes</span>
+                            <h3 class="card-title">Belgian Chocolate Cake</h3>
+                            <p>Rich dark chocolate ganache aur soft cocoa sponge ka behtareen sangam.</p>
+                            <div class="card-price">
+                                <span>Rs. 2,400</span>
+                                <a href="menu.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">View Menu</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://www.kingarthurbaking.com/sites/default/files/styles/featured_image_sm/public/2023-03/Pain-De-Campagne_0961.jpg?itok=30zsacau" alt="Artisan Country Sourdough" class="card-img">
+                        <div class="card-body">
+                            <span class="card-tag">Artisan Bread</span>
+                            <h3 class="card-title">Country Sourdough Loaf</h3>
+                            <p>36 ghante fermented sourdough bread crispy crust aur soft andaruni texture ke saath.</p>
+                            <div class="card-price">
+                                <span>Rs. 650</span>
+                                <a href="menu.html" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">View Menu</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand-logo" style="color: #fff; margin-bottom: 15px;">
+                        <i class="fas fa-bread-slice"></i> Crumb<span>&Crust</span>
+                    </a>
+                    <p>Hum 2010 se taza, khalis aur lajawab bakery items bana kar aapki khushiyon mein mithas ghol rahe hain.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Bakery Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links">
+                        <li>Mon - Fri: 7:00 AM - 11:00 PM</li>
+                        <li>Saturday: 8:00 AM - 12:00 AM</li>
+                        <li>Sunday: 8:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-location-dot"></i> Main Boulevard, Gulshan-e-Iqbal, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> hello@crumbandcrust.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Crumb & Crust Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

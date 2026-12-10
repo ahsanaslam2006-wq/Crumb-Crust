@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <title>Bakery Menu | Cakes, Pastries, Sourdough Breads & Desserts</title>
+    <link rel="shortcut icon" href="logo.jpeg" type="image/x-icon">
+    <meta name="description" content="Explore the complete Crumb & Crust Bakery menu featuring chocolate cakes, red velvet, French croissants, sourdough loaves, donuts, and cookies.">
+    <meta name="keywords" content="Bakery Menu, Cake Prices, Pastries Menu, Sourdough Bread, Donuts, Cookies, Dessert Menu">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.crumbandcrustbakery.com/menu.html">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class="fas fa-bread-slice"></i> Crumb<span>&Crust</span>
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html" class="active">Bakery Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 4-SLIDE CAROUSEL -->
+    <section class="hero-carousel" aria-label="Bakery Menu Highlights">
+        <!-- Slide 1: Bakery Menu Main Info -->
+        <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Our Full Bakery Menu</span>
+                <h1>Freshly Baked Treats For Every Craving</h1>
+                <p>Neeche diye gaye menu mein cakes, French pastries, artisan breads aur cookies ki mukammal list aur prices dekhein.</p>
+                <a href="#menu-catalog" class="btn btn-primary">Browse Menu Items</a>
+            </div>
+        </div>
+
+        <!-- Slide 2: Home Link -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Back to Home</span>
+                <h1>Discover Our Bakery Highlights</h1>
+                <p>Home page par wapas jayein aur hamari bakery ki khasiyat aur daily fresh deals dekhein.</p>
+                <a href="index.html" class="btn btn-primary">Go to Home Page</a>
+            </div>
+        </div>
+
+        <!-- Slide 3: About Link -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Behind The Scenes</span>
+                <h1>How We Bake With Pure Ingredients</h1>
+                <p>Hamari recipes aur master bakers ke baare mein mazeed maloomat hasil karein.</p>
+                <a href="about.html" class="btn btn-primary">Go to About Page</a>
+            </div>
+        </div>
+
+        <!-- Slide 4: Contact Link -->
+        <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1600&q=80');">
+            <div class="slide-content">
+                <span class="slide-badge">Place Your Order</span>
+                <h1>Want a Custom Cake or Bulk Order?</h1>
+                <p>Apne event ya birthday ke liye custom order book karne ke liye abhi contact karein.</p>
+                <a href="contact.html" class="btn btn-primary">Order / Contact Now</a>
+            </div>
+        </div>
+
+        <button class="carousel-btn prev-btn" id="prevSlide" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn" id="nextSlide" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- MAIN BAKERY MENU SECTION -->
+    <main id="menu-catalog" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Handcrafted Selection</span>
+                <h2 class="section-title">Explore Our Bakery Menu</h2>
+                <p>Category select karke apne pasandeeda items filter karein.</p>
+            </div>
+
+            <!-- Interactive Filter Buttons -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries & Donuts</button>
+                <button class="filter-btn" data-filter="breads">Artisan Breads</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid-3">
+                <!-- Item 1 -->
+                <article class="card menu-item" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Belgian Chocolate Fudge Cake" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Cakes</span>
+                        <h3 class="card-title">Belgian Chocolate Fudge</h3>
+                        <p>Moist dark chocolate sponge layered with silky Belgian ganache.</p>
+                        <div class="card-price">
+                            <span>Rs. 2,400</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="card menu-item" data-category="cakes">
+                    <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&w=800&q=80" alt="Classic Red Velvet Cake" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Cakes</span>
+                        <h3 class="card-title">Classic Red Velvet</h3>
+                        <p>Velvety crimson layers topped with rich Philadelphia cream cheese frosting.</p>
+                        <div class="card-price">
+                            <span>Rs. 2,600</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="card menu-item" data-category="pastries">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Almond Butter Croissant" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Pastries & Donuts</span>
+                        <h3 class="card-title">Almond Butter Croissant</h3>
+                        <p>Flaky golden pastry filled with roasted almond frangipane cream.</p>
+                        <div class="card-price">
+                            <span>Rs. 420</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 4 -->
+                <article class="card menu-item" data-category="pastries">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80" alt="Glazed Brioche Donuts" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Pastries & Donuts</span>
+                        <h3 class="card-title">Belgian Glazed Donuts</h3>
+                        <p>Soft pillowy brioche donuts dipped in vanilla bean and dark chocolate glaze.</p>
+                        <div class="card-price">
+                            <span>Rs. 280</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 5 -->
+                <article class="card menu-item" data-category="breads">
+                    <img src="https://www.kingarthurbaking.com/sites/default/files/styles/featured_image_sm/public/2023-03/Pain-De-Campagne_0961.jpg?itok=30zsacau" alt="Artisan Country Sourdough" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Artisan Breads</span>
+                        <h3 class="card-title">Country Sourdough Loaf</h3>
+                        <p>Naturally leavened sourdough with a crackling crust and airy crumb.</p>
+                        <div class="card-price">
+                            <span>Rs. 650</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 6 -->
+                <article class="card menu-item" data-category="breads">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80" alt="Multigrain Seeded Bread" class="card-img">
+                    <div class="card-body">
+                        <span class="card-tag">Artisan Breads</span>
+                        <h3 class="card-title">Multigrain Harvest Loaf</h3>
+                        <p>Healthy whole wheat loaf packed with flax, sunflower, and pumpkin seeds.</p>
+                        <div class="card-price">
+                            <span>Rs. 550</span>
+                            <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Order Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand-logo" style="color: #fff; margin-bottom: 15px;">
+                        <i class="fas fa-bread-slice"></i> Crumb<span>&Crust</span>
+                    </a>
+                    <p>Hum 2010 se taza, khalis aur lajawab bakery items bana kar aapki khushiyon mein mithas ghol rahe hain.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Bakery Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links">
+                        <li>Mon - Fri: 7:00 AM - 11:00 PM</li>
+                        <li>Saturday: 8:00 AM - 12:00 AM</li>
+                        <li>Sunday: 8:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-location-dot"></i> Main Boulevard, Gulshan-e-Iqbal, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> hello@crumbandcrust.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Crumb & Crust Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
